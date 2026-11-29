@@ -1,18 +1,59 @@
-## Downtime
-1) vincolare esterni con legame planare
-2) animare morti
-3) scrutare qualcuno
-4) preparare incantesimi a lunga durata
-5) raccogliere informazioni
-6) potenziare equipaggiamento
+## Aumentare la Diplomazia:
+- incantesimi:
+	- (sl.0) [diplomazia potenziata](https://golarion.altervista.org/wiki/Incantesimi/Diplomazia_Potenziata) (+2) (Bonus Competenza)
+	- (sl.1) [adattamento culturale](https://golarion.altervista.org/wiki/Incantesimi/Adattamento_Culturale) (+2)
+	- (sl.2) [Splendore dell'Aquila](https://golarion.altervista.org/wiki/Incantesimi/Splendore_dell%27Aquila) (+2) (Bonus Potenziamento)
+- consumabili:
+	- [Kit per Profumi](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura) (+1)
+	- [Profumo e Colonia](https://golarion.altervista.org/wiki/Equipaggiamento_di_Golarion#Profumo/Colonia) (+2)
+	- [Libro Blu](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura) (+2)
+## Aumentare le Conoscenze:
+- incantesimi:
+	- (sl.2) [comunione ancestrale](https://golarion.altervista.org/wiki/Incantesimi/Comunione_Ancestrale) (+4/.../+8) (Bonus Cognitivo)
+	- (sl.2) [epifania della pagina legata](https://golarion.altervista.org/wiki/Incantesimi/Epifania_della_Pagina_Legata) (+1/.../+10)
+	- (sl.3) [incanalare vigore](https://golarion.altervista.org/wiki/Incantesimi/Incanalare_Vigore) (+4) (Bonus Competenza)
+- consumabili:
+	- [Libro dei Rompicapi](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura) (V)
+## Aumentare un'Abilità
+- incantesimi:
+	- (sl.0) [guida](https://golarion.altervista.org/wiki/Guida "Guida") (+1) (Bonus Competenza)
+	- (sl.1) [benedizione karmica](https://golarion.altervista.org/wiki/Incantesimi/Benedizione_Karmica) (+3)
+	- (sl.1) [strategia di ripiego](https://golarion.altervista.org/wiki/Incantesimi/Strategia_di_Ripiego) (V)
+	- (sl.2) [cleromanzia](https://golarion.altervista.org/wiki/Incantesimi/Cleromanzia) (+1/.../+4) (Bonus Fortuna)
+	- (sl.3) [concedere cognizione](https://golarion.altervista.org/wiki/Incantesimi/Concedere_Cognizione) (+2/.../+6) (V) (Bonus Cognitivo)
+- oggetti attivabili:
+	- [Quadrifoglio](https://golarion.altervista.org/wiki/Quadrifoglio) (+2) (Bonus Fortuna)
+- poteri di dominio:
+	- [visione di follia](https://golarion.altervista.org/wiki/Dominio_della_Follia) (+1/.../+10)
 
-### Incantesimi:
-- [germoglio di fiordimetallo](https://golarion.altervista.org/wiki/Incantesimi/Germogli_di_Fiordimetallo) (1g/lv)
-- [legione delle tombe](https://golarion.altervista.org/wiki/Incantesimi/Legione_delle_Tombe) (7g)
-- [memoria ombra di sarzari](https://golarion.altervista.org/wiki/Incantesimi/Memoria_Ombra_di_Sarzari) (30d) (M 1500mo)
-
-- [scrutare](https://golarion.altervista.org/wiki/Incantesimi/Scrutare) (M 1000 mo)
-- [scrutare superiore](https://golarion.altervista.org/wiki/Incantesimi/Scrutare_Superiore)
-
-- [ritratto istantaneo](https://golarion.altervista.org/wiki/Incantesimi/Ritratto_Istantaneo)
-
+## Downtime:
+- (lv.3) potenziare equipaggiamento con [trasformazione perfetta](https://golarion.altervista.org/wiki/Incantesimi/Trasformazione_Perfetta) (M 150/300mo)
+- (lv.5) creare scheletri insanguinati con [animare morti](https://golarion.altervista.org/wiki/Incantesimi/Animare_Morti)
+- (lv.7) vincolare esterni con [legame planare](https://golarion.altervista.org/wiki/Incantesimi/Legame_Planare)
+- (lv.13) affliggere qualcuno tramite [visione di lamasthu](https://golarion.altervista.org/wiki/Incantesimi/Visione_di_Lamashtu):
+	- [maledizione condizionata](https://golarion.altervista.org/wiki/Incantesimi/Maledizione_Condizionata)
+	- [maledizione maggiore](https://golarion.altervista.org/wiki/Incantesimi/Maledizione_Maggiore)
+	- [dissolvi magie superiore](https://golarion.altervista.org/wiki/Incantesimi/Dissolvi_Magie_Superiore)
+	- [costrizione/cerca](https://golarion.altervista.org/wiki/Incantesimi/Costrizione/Cerca)
+- ricercare nuovi incantesimi:
+	- (lv.1) [Moneta di Sangue](https://golarion.altervista.org/wiki/Incantesimi/Moneta_di_Sangue), divino
+- usare incantesimi a lunga durata:
+	- (lv.7) [divinazione](https://golarion.altervista.org/wiki/Incantesimi/Divinazione) (7g) (M 25mo)
+	- (lv.11) [memoria ombra di sarzari](https://golarion.altervista.org/wiki/Incantesimi/Memoria_Ombra_di_Sarzari) (30g) (M 1500mo)
+	- (lv.15) [legione delle tombe](https://golarion.altervista.org/wiki/Incantesimi/Legione_delle_Tombe) (7g)
+- creare materiali/consumabili:
+	- (lv.1) [germoglio di fiordimetallo](https://golarion.altervista.org/wiki/Incantesimi/Germogli_di_Fiordimetallo) (1g/lv)
+	- (lv.1) [ritratto istantaneo](https://golarion.altervista.org/wiki/Incantesimi/Ritratto_Istantaneo) (∞)
+	- (lv.5) [acque di lamashtu](https://golarion.altervista.org/wiki/Incantesimi/Acque_di_Lamashtu) (∞) (M 250mo)
+- raccogliere informazioni:
+	- (lv.5) [parlare con i morti](https://golarion.altervista.org/wiki/Incantesimi/Parlare_con_i_Morti)
+	- (lv.5) [penetrare immagine](https://golarion.altervista.org/wiki/Incantesimi/Penetrare_Immagine)
+	- (lv.5) [localizza oggetto](https://golarion.altervista.org/wiki/Incantesimi/Localizza_Oggetto)
+	- (lv.15) [rivela locazioni](https://golarion.altervista.org/wiki/Incantesimi/Rivela_Locazioni)
+	- (lv.9) [scrutare](https://golarion.altervista.org/wiki/Incantesimi/Scrutare)
+	- (lv.11) [scrutare superiore](https://golarion.altervista.org/wiki/Incantesimi/Scrutare_Superiore)
+- donare incantesimi agli alleati:
+	- (lv.7) [infondere capacità magiche](https://golarion.altervista.org/wiki/Incantesimi/Infondere_Capacit%C3%A0_Magiche) (∞)
+	- (lv.9) [contratto incantato inferiore](https://golarion.altervista.org/wiki/Incantesimi/Contratto_Incantato_Inferiore) (∞)
+	- (lv.13) [contratto incantato](https://golarion.altervista.org/wiki/Incantesimi/Contratto_Incantato) (∞)
+	- (lv.17) [contratto incantato superiore](https://golarion.altervista.org/wiki/Incantesimi/Contratto_Incantato_Superiore) (∞)

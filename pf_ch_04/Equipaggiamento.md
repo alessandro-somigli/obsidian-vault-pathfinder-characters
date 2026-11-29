@@ -16,6 +16,7 @@
 - [Profumo e Colonia](https://golarion.altervista.org/wiki/Equipaggiamento_di_Golarion#Profumo/Colonia) x23
 
 #### Da Comprare:
+- altare portatile 250mo
 - onice 300mo
 - acqua sacrilega x2 50mo
 - maschera, abito da viaggiatore x2 2.2mo
