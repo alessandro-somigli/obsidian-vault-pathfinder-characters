@@ -6,6 +6,7 @@
 	- dedicati: 800mo
 	- liberi: 39mo
 #### Oggetti non Magici e Consumabili:
+- altare portatile  250mo
 - [Berretto del Vigile](https://golarion.altervista.org/wiki/Equipaggiamento_di_Golarion#Berretto_del_Vigile)
 - [Passe Partout](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura)
 - [Piede di Porco](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura)
