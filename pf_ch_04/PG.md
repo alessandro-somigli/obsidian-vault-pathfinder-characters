@@ -1,7 +1,7 @@
 nome: Alhazred
 soprannome: -
 
-allineamento: CNN
+allineamento: CN
 
 linguaggi: Comune, Nanico
 età: 227
