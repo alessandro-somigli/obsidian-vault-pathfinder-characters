@@ -2,9 +2,9 @@
 - armatura: [Armatura Completa](https://golarion.altervista.org/wiki/Armature) +0
 - altro:
 	- [Pietra Magica Sfera Rosa e Verde Incrinata](https://golarion.altervista.org/wiki/Pietre_Magiche)
-- soldi: 840mo
+- soldi: 839mo
 	- dedicati: 800mo
-	- liberi: 40mo
+	- liberi: 39mo
 #### Oggetti non Magici e Consumabili:
 - [Berretto del Vigile](https://golarion.altervista.org/wiki/Equipaggiamento_di_Golarion#Berretto_del_Vigile)
 - [Passe Partout](https://golarion.altervista.org/wiki/Oggetti_d%27Avventura)
@@ -16,7 +16,6 @@
 - [Profumo e Colonia](https://golarion.altervista.org/wiki/Equipaggiamento_di_Golarion#Profumo/Colonia) x23
 
 #### Da Comprare:
-[Altare Portatile](https://golarion.altervista.org/wiki/Attrezzi_di_Classe_e_Abilit%C3%A0) (250 mo)
 - onice 300mo
 - acqua sacrilega x2 50mo
 - maschera, abito da viaggiatore x2 2.2mo
